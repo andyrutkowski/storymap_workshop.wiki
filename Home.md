@@ -1,6 +1,6 @@
-Welcome to the storymapjs_workshop wiki!
+Welcome to the storymap_workshop wiki!
 
-This workshop will introduce you to the basics of story-mapping. By the end of the workshop you will understand the elements needed for making your own storymap and will have started to make your own a given platform. 
+This workshop will introduce you to the basics of story-mapping. By the end of the workshop you will understand the elements needed for making your own storymap and will have a storymap of your own that you can share and continue to work on. 
 
 Outline for the workshop:
 
