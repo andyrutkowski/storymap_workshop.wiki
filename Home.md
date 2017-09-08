@@ -13,3 +13,9 @@ Outline for the workshop:
 ###  7. ArcGIS Storymaps for journal/immersive
 ###  8. Datasets to help you tell a story
 ###  9. Basics of Georeferencing 
+
+1. Whats a storymap?
+2. Now how do we get old maps digitized?
+3. So where can I store these maps?
+4. Wow, now I can describe that time...
+5. I can add that?
