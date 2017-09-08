@@ -1,1 +1,0 @@
-Georeferencing is the process . . .
