@@ -4,7 +4,7 @@ This workshop will introduce you to the basics of story-mapping. By the end of t
 
 Outline for the workshop:
 
-###  1. The basic elements for a good storymap
+###  1. [The basic elements for a good storymap](https://github.com/andyrutkowski/storymap_workshop/wiki/1.-The-basics)
 ###  2. Different types of storymaps (basic point map, narrative point map, and journal/immersive)
 ###  3. A map-making toolkit
 ###  4. Mapbox to host a georeferenced map
