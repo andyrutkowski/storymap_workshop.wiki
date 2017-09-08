@@ -5,8 +5,11 @@ This workshop will introduce you to the basics of story-mapping. By the end of t
 Outline for the workshop:
 
 ###  1. The basic elements for a good storymap
-###  2. Point-to-point vs. Immersive
-###  3. Focus on StoryMap JS for point to point story-telling
-###  4. Focus on ArcGIS Storymaps for immersive
-###  5. Datasets to help you tell a story
-###  6. Basics of Georeferencing
+###  2. Different types of storymaps (basic point map, narrative point map, and journal/immersive)
+###  3. A map-making toolkit
+###  4. Mapbox to host a georeferenced map
+###  5  CARTO for point map
+###  6. StoryMap JS for narrative point to point 
+###  7. ArcGIS Storymaps for journal/immersive
+###  8. Datasets to help you tell a story
+###  9. Basics of Georeferencing 
